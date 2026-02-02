@@ -1,0 +1,40 @@
+
+# Core Backend
+
+fastapi
+uvicorn
+
+
+# Data & ML
+
+pandas
+numpy
+scikit-learn
+xgboost
+mlflow
+pickle-mixin
+
+
+# Validation & API
+
+pydantic
+
+
+# Monitoring
+
+prometheus-client
+
+
+# Database (future-ready)
+
+sqlalchemy
+
+
+# Testing
+
+pytest
+httpx
+
+# Utilities
+
+python-dotenv
